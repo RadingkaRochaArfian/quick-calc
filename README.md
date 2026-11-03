@@ -50,7 +50,7 @@ The project decouples concerns into modular layers:
 
   <!-- Image Preview Container -->
   <p align="center">
-    <img width="800" alt="Quick Calc UI Preview" src="https://res.cloudinary.com/eugha5xa/image/upload/v1793715569/kcalc.gif" />
+    <img width="800" alt="Quick Calc UI Preview" src="https://github.com/user-attachments/assets/e7d0a2b5-c720-4eb6-b9b8-1b4a94b6c544" />
   </p>
 
   <p align="center"><i>Main UI preview of Quick Calc with the History Panel active.</i></p>
